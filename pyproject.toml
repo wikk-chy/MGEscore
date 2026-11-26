@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mgescore"
+version = "0.2.0"
+description = "Cell type definition by Marker Gene Expression score (MGEscore)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21",
+    "pandas>=1.5",
+]
+
+[project.scripts]
+mgescore = "celltypedefined.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["celltypedefined*"]

@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Legacy temporary output
+matrix-cluster-tmp.csv
